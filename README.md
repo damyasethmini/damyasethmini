@@ -107,7 +107,7 @@ Computer-vision application using pose estimation and state-based workflows to i
 
 **[RiverInsight — River Bank Erosion](https://github.com/IT21174230/RiverInsight)**
 
-Collaborative project focused on riverbank erosion.
+Collaborative university research project focused on riverbank erosion, contributing to the group's research and project development.
 
 ---
 
