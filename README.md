@@ -160,7 +160,7 @@ Interested in opportunities and collaborations across **Artificial Intelligence,
 
 <a href="https://www.linkedin.com/in/damya-sethmini/">LinkedIn</a> &nbsp; · &nbsp;
 <a href="https://github.com/damyasethmini/damya-ai-portfolio">Portfolio Source Code</a> &nbsp; · &nbsp;
-<a href="mailto:damyasethmini0624@gmail.com">Email</a>
+<a href="mailto:workforsethmini@gmail.com">Email</a>
 
 <br/><br/>
 
